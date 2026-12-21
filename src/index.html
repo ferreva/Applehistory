@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru" class="page">
+@include('partials/head.html')
+<body class="page__body" id="top">
+  <div class="site-container">
+    @include('partials/header.html')
+    <main>
+      <section class="intro container" aria-labelledby="hero-title">
+        <div><p class="eyebrow">НЕЗАВИСИМЫЙ ЖУРНАЛ ОБ APPLE</p><h1 id="hero-title">Технологии Apple.<br>С историей.</h1></div>
+        <p class="intro__text">От культовых устройств до свежих релизов. Разбираемся, что меняется и почему это важно.</p>
+      </section>
+      <section class="feature container" aria-label="Выбор редакции">
+        <div class="feature__image"><img src="img/iphone-16-pro.jpg" alt="iPhone 16 Pro в титановом корпусе"></div>
+        <div class="feature__copy"><p class="eyebrow">01 / ВЫБОР РЕДАКЦИИ</p><h2>iPhone 16 Pro</h2><p>Кнопка управления камерой, тихие обновления и главный вопрос: стоит ли переходить с 15 Pro?</p><a class="pill-link" href="#reviews">Читать обзор <span>↗</span></a></div>
+      </section>
+      <div class="feature-controls container"><span class="feature-count">01 / 03</span><div><button type="button" class="round-button" data-feature-prev aria-label="Предыдущий материал">←</button><button type="button" class="round-button round-button--dark" data-feature-next aria-label="Следующий материал">→</button></div></div>
+      <section class="reviews section" id="reviews"><div class="container"><div class="section-heading"><div><p class="eyebrow">01 / ОБЗОРЫ</p><h2>Свежие обзоры</h2></div><p>Техника в деле, а не только на бумаге.</p></div>
+        <div class="review-grid">
+          <article class="review-card"><a class="review-card__image" href="#contact"><img src="img/ipad-pro-m4.jpg" alt="Планшет iPad Pro на M4"></a><div class="review-card__meta"><span>ПЛАНШЕТЫ</span><span>7 мин</span></div><h3>iPad Pro на M4</h3><p>OLED, тонкий корпус и вопрос: может ли iPad заменить ноутбук?</p><a class="text-link" href="#contact">К обзору ↗</a></article>
+          <article class="review-card"><a class="review-card__image" href="#contact"><img src="img/apple-watch-series-10.jpg" alt="Apple Watch Series 10"></a><div class="review-card__meta"><span>ЧАСЫ</span><span>5 мин</span></div><h3>Apple Watch Series 10</h3><p>Больше экран, тоньше корпус. Что меняется в повседневном использовании?</p><a class="text-link" href="#contact">К обзору ↗</a></article>
+          <article class="review-card"><a class="review-card__image" href="#contact"><img src="img/macbook-air-m3.jpg" alt="MacBook Air на M3"></a><div class="review-card__meta"><span>КОМПЬЮТЕРЫ</span><span>8 мин</span></div><h3>MacBook Air на M3</h3><p>Тихий и лёгкий Mac для работы: кому хватит Air, а кому нужен Pro?</p><a class="text-link" href="#contact">К обзору ↗</a></article>
+        </div></div></section>
+      <section class="archive section" id="archive"><div class="container"><div class="section-heading"><div><p class="eyebrow">02 / АРХИВ</p><h2>История Apple</h2></div><p>От первого iPhone до чипа M1: три запуска, которые изменили смартфоны, планшеты и компьютеры Mac.</p></div>
+        <div class="archive-list">
+          <article class="archive-item"><time>2007</time><div><h3>Первый iPhone</h3><p>Первый iPhone объединил телефон, iPod и браузер. Вместо физической клавиатуры Apple предложила большой экран с управлением пальцами.</p></div><span>↗</span></article>
+          <article class="archive-item"><time>2010</time><div><h3>Первый iPad</h3><p>Первый iPad получил 9,7-дюймовый экран. На нём было удобнее, чем на телефоне, читать, смотреть видео и пользоваться интернетом.</p></div><span>↗</span></article>
+          <article class="archive-item"><time>2020</time><div><h3>Mac на Apple M1</h3><p>M1 стал первым чипом Apple для Mac. Переход с Intel позволил выпустить MacBook Air без вентилятора.</p></div><span>↗</span></article>
+        </div></div></section>
+      <section class="contact section" id="contact"><div class="container contact__panel"><div class="contact__intro"><p class="eyebrow">03 / ОБРАТНАЯ СВЯЗЬ</p><h2>Напишите нам</h2><p>Есть идея для обзора, заметили ошибку или хотите поделиться своим опытом? Расскажите нам.</p></div>
+        <form class="contact-form"><label for="email">Ваша почта</label><input id="email" name="email" type="email" placeholder="name@example.com" required><label for="message">Сообщение</label><textarea id="message" name="message" rows="3" placeholder="Напишите ваше предложение…" required></textarea><button class="pill-link" type="submit">Отправить сообщение <span>↗</span></button><p class="form-status" aria-live="polite">Ответим на указанный адрес. Без рассылок.</p></form>
+      </div></section>
+    </main>
+    @include('partials/footer.html')
+  </div>
+</body>
+</html>
